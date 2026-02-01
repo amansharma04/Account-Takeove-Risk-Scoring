@@ -1,18 +1,33 @@
-# Account-Takeove-Risk-Scoring
-Account takeover attacks often involve abnormal login behavior such as risky IP addresses, reused devices, repeated failed login attempts, and off-hours activity. The goal of this project is to prioritize suspicious login events for ATO review.
 # Account Takeover Risk Scoring
 
-This project demonstrates an explainable approach to detecting account takeover
-attempts using Python and pandas. A synthetic dataset was used to simulate login
-behavior and common fraud signals such as IP reputation, device reuse, failed login
-attempts, and time-of-day risk.
+This project demonstrates an explainable approach to identifying potential account takeover (ATO)
+login events using Python and pandas in a Jupyter Notebook.
+
+Account takeover (ATO) is a type of fraud in which an attacker gains unauthorized access
+to user accounts by guessing passwords, using stolen credentials, or exploiting weaknesses
+in authentication.
+
+## Project Overview
+
+- Created a small synthetic dataset simulating login events.
+- Built fraud signals including:
+  - login hour (off-hours risk)
+  - IP reputation (IP risk score)
+  - device reuse across accounts
+  - repeated failed login attempts
+- Combined these signals into a weighted risk score.
+- Sorted events to prioritize high-risk login events for manual review.
 
 ## Key Skills Demonstrated
-- Fraud signal design and feature engineering
-- Python and pandas data analysis
-- Explainable risk scoring
-- Fraud prioritization and decision-making
 
-## Outcome
-Login events with multiple overlapping risk indicators were prioritized for manual
-review, while low-risk events were filtered out to reduce false positives.
+- Python programming
+- pandas for data manipulation
+- feature engineering for fraud signals
+- explainable risk scoring logic
+- Jupyter Notebook documentation
+
+## Tools Used
+
+- Python
+- pandas
+- Jupyter Notebook
